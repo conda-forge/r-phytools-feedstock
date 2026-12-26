@@ -3,7 +3,7 @@
 
 package:
   name: r-phytools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3c4facf55d3fffe97b9453bac3f6d398abed8b5896bc2b83bf6811957be27f01
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
